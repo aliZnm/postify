@@ -10,9 +10,9 @@ function App() {
   let buttonText = theme;
   function toggleTheme(){
     setTheme(prevTheme => prevTheme === "light" ? "dark" : "light");
-    buttonText = theme;
   }
 
+  
   useEffect(() => {
     document.body.className = theme;
   }, [theme]);
@@ -21,7 +21,7 @@ function App() {
     <>
     <Header 
     onClick={toggleTheme}
-    buttonText={buttonText}/>
+    buttonText={theme === "dark mode" ? "light mode" : "dark mode"}/>
     <h1 className='hero-title'>Turn simple topics into high-performing content in seconds!</h1>
     <Form />
     </>
